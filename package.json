@@ -1,0 +1,28 @@
+{
+  "name": "goapp-bug-33195-validation",
+  "version": "1.0.0",
+  "description": "Validación funcional API CancelacionAutomaticaViajes - GoApp",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:serial": "playwright test --workers=1",
+    "validar": "playwright test bug-33195-cancelaviajes.spec.js --headed --workers=1",
+    "clean": "rm -rf playwright-report evidence-validacion test-results",
+    "validate-api": "npm run test:serial -- --reporter=list"
+  },
+  "keywords": ["api", "testing", "playwright", "qe", "automation", "bug-validation"],
+  "author": "QA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.1"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

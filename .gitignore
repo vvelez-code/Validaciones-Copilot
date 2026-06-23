@@ -1,0 +1,14 @@
+node_modules/
+.playwright/
+.env
+.env.local
+*.log
+test-results/
+playwright-report/
+evidence-validacion/
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+*.iml

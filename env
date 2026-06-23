@@ -1,0 +1,6 @@
+SWAGGER_URL=https://goappassignation-test.azurewebsites.net/swagger/index.html
+API_BASE_URL=https://goappassignation-test.azurewebsites.net
+ENDPOINT=/api/v1/Viajes/CancelacionAutomaticaViajes
+BUG_ID=33195
+PROJECT=GoApp
+ORGANIZATION=navisafit
